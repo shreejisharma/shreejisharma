@@ -62,3 +62,16 @@ Just visit the app and upload your own data, or explore it with the built-in sam
 ### Let's connect
 
 I'm open to opportunities in remote sensing, GIS, and applied machine learning for Earth observation. Feel free to reach out!
+
+---
+
+## 🔴 Other Projects
+
+### 24/7 YouTube Stream Manager
+A Streamlit-based control panel that automates continuous YouTube live streaming using FFmpeg and yt-dlp, with a no-code interface to manage video playlists and stream keys.
+
+[▶ Open Live App](https://247-youtube-live-streamer.streamlit.app/)
+
+*(Source code kept private)*
+
+---
