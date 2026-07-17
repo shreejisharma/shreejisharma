@@ -72,6 +72,6 @@ A Streamlit-based control panel that automates continuous YouTube live streaming
 
 [▶ Open Live App](https://247-youtube-live-streamer.streamlit.app/)
 
-*(Source code kept private)*
+*(Private repo — code available on request)*
 
 ---
